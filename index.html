@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Simple Quiz</h1>
+
+<div id="quiz-box">
+<h2 id="question">Question</h2>
+
+<div class="options">
+<label><input type="radio" name="option" value="0"> <span id="opt0"></span></label>
+<label><input type="radio" name="option" value="1"> <span id="opt1"></span></label>
+<label><input type="radio" name="option" value="2"> <span id="opt2"></span></label>
+<label><input type="radio" name="option" value="3"> <span id="opt3"></span></label>
+</div>
+
+<button onclick="nextQuestion()">Next</button>
+</div>
+
+<div id="result-box" style="display:none;">
+<h2>Your Score</h2>
+<p id="score"></p>
+<button onclick="restartQuiz()">Restart</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
